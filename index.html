@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flor animada para mi novia</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #fce4ec;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .flor {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            animation: girar 6s linear infinite;
+        }
+
+        .petalo {
+            width: 60px;
+            height: 60px;
+            background-color: pink;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .petalo:nth-child(1) { top: 0; left: 20px; }
+        .petalo:nth-child(2) { top: 20px; left: 0; }
+        .petalo:nth-child(3) { top: 20px; left: 40px; }
+        .petalo:nth-child(4) { top: 40px; left: 20px; }
+
+        .centro {
+            width: 40px;
+            height: 40px;
+            background-color: yellow;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+        }
+
+        .tallo {
+            width: 10px;
+            height: 150px;
+            background-color: green;
+            margin-top: -10px;
+        }
+
+        h1 {
+            color: red;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        strong {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Animación de giro */
+        @keyframes girar {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Corazones animados */
+        .corazon {
+            position: absolute;
+            font-size: 24px;
+            color: hotpink;
+            animation: destello 2s ease-in-out infinite;
+        }
+
+        .corazon:nth-child(1) { top: -30px; left: -40px; animation-delay: 0s; }
+        .corazon:nth-child(2) { top: -30px; right: -40px; animation-delay: 0.5s; }
+        .corazon:nth-child(3) { bottom: -30px; left: -40px; animation-delay: 1s; }
+        .corazon:nth-child(4) { bottom: -30px; right: -40px; animation-delay: 1.5s; }
+
+        @keyframes destello {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="flor">
+        <div class="petalo"></div>
+        <div class="petalo"></div>
+        <div class="petalo"></div>
+        <div class="petalo"></div>
+        <div class="centro"></div>
+    </div>
+    <div class="tallo"></div>
+    <h1>
+        💖 Báñate amor porfa 💖
+        <span class="corazon">💖</span>
+        <span class="corazon">💖</span>
+        <span class="corazon">💖</span>
+        <span class="corazon">💖</span>
+    </h1>
+    <strong>De tu amor David</strong>
+</body>
+</html>
